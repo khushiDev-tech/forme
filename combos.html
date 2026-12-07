@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Combos — FORME.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500;1,700;1,800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="site-head">
+    <div class="topbar">
+      <div class="container">
+        <p>Free Shipping Sitewide on Every Order, Don't Miss Out!</p>
+        <div class="topbar-auth">
+          <a href="signin.html">Login</a>
+          <span aria-hidden="true">|</span>
+          <a href="signup.html">Signup</a>
+        </div>
+      </div>
+    </div>
+    <header class="header">
+      <div class="container header-bar">
+        <a class="brand" href="index.html">
+          <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#f6c400" /><path fill="#111" d="M6.5 28.5 14 15.2l4.1 6.4 4.4-9.6L33.5 28.5H6.5z" /></svg>
+          <span>FORME.</span>
+        </a>
+        <nav class="nav" id="nav" aria-label="Primary">
+          <a href="plp.html?cat=shirts">Topwear</a>
+          <a href="plp.html?cat=trousers">Bottomwear</a>
+          <a href="combos.html">Combos</a>
+          <a href="plp.html?cat=arrivals">New Arrivals</a>
+          <a href="plp.html?cat=winter">Winterwear</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <a class="icon-btn wish-nav" href="wishlist.html" aria-label="Wishlist">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.2 4.8 13a4.2 4.2 0 0 1 6-6L12 8.2 13.2 7a4.2 4.2 0 0 1 6 6L12 20.2z"/></svg>
+            <span class="bag-badge" id="wish-count">0</span>
+          </a>
+          <button class="icon-btn bag-btn" id="bag-btn" type="button" aria-label="Bag">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 8.5h11l-.8 11h-9.4l-.8-11z" /><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5" /></svg>
+            <span class="bag-badge" id="bag-count">0</span>
+          </button>
+          <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <main class="shop-page">
+    <div class="container">
+      <nav class="crumbs" aria-label="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>›</span>
+        <span>Combos</span>
+      </nav>
+      <img class="upi-banner-img" src="image/site/upi.jpg" alt="Get an extra ₹29 off on UPI and all prepaid orders" />
+      <header class="combo-intro">
+        <h1>Combos</h1>
+        <p>30 Lakh+ times Bharat said “yes” to value. Pick a combo, then choose your 9 options.</p>
+      </header>
+      <div class="combo-board">
+        <a class="combo-card" href="plp.html?cat=combo-loose-pj"><span class="combo-photo"><img src="image/site/combo-pyjama.png" alt="Loose-Fit Pyjamas, pick any 2" /></span></a>
+        <a class="combo-card" href="plp.html?cat=combo-plain-shirts"><span class="combo-photo"><img src="image/site/combo-plain-shirts.png" alt="Plain Shirts, pick any 3" /></span></a>
+        <a class="combo-card" href="plp.html?cat=combo-polo"><span class="combo-photo"><img src="image/site/combo-polo.png" alt="Polo T-shirts, pick any 3" /></span></a>
+        <a class="combo-card" href="plp.html?cat=combo-satin"><span class="combo-photo"><img src="image/site/combo-satin.png" alt="Double Cuff Satin Shirts, pick any 2" /></span></a>
+        <a class="combo-card" href="plp.html?cat=combo-regular-pj"><span class="combo-photo"><img src="image/site/combo-regular-pj.png" alt="Regular-Fit Pyjamas, pick any 2" /></span></a>
+        <a class="combo-card" href="plp.html?cat=combo-plain-tee"><span class="combo-photo"><img src="image/site/combo-plain-tee.png" alt="Plain T-shirts combo" /></span></a>
+        <a class="combo-card" href="plp.html?cat=combo-melange"><span class="combo-photo"><img src="image/site/combo-melange.png" alt="Melange Polo combo" /></span></a>
+        <a class="combo-card" href="plp.html?cat=combo-jacquard"><span class="combo-photo"><img src="image/site/combo-jacquard.png" alt="Jacquard T-shirt combo" /></span></a>
+        <a class="combo-card" href="plp.html?cat=combo-jogger"><span class="combo-photo"><img src="image/site/combo-jogger.png" alt="Single Pocket Jogger combo" /></span></a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="foot-news">
+        <p>Xclusive coupons, extra savings, and tons of EVERYDAY deals delivered straight to your Inbox.</p>
+        <form class="newsletter" id="newsletter">
+          <label class="sr-only" for="email">Email address</label>
+          <input id="email" type="email" placeholder="Enter your email address" required />
+          <button type="submit">Subscribe Now</button>
+          <p class="form-note" id="form-note" hidden>You're subscribed.</p>
+        </form>
+      </div>
+      <p class="copyright">Copyright © 2026 FORME. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <aside class="drawer" id="drawer" hidden aria-label="Shopping bag">
+    <div class="drawer-head">
+      <h3>Bag</h3>
+      <button class="text-btn" id="close-drawer" type="button">Close</button>
+    </div>
+    <ul id="bag-list"></ul>
+    <p class="drawer-total">Total <span id="bag-total">₹0</span></p>
+  </aside>
+  <div class="backdrop" id="backdrop" hidden></div>
+
+  <script src="shop.js"></script>
+  <script src="account.js"></script>
+  <script src="wishlist.js"></script>
+  <script src="search.js"></script>
+</body>
+</html>

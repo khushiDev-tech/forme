@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign up — FORME.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="auth-body">
+  <div class="topbar">
+    <div class="container">
+      <p>Free Shipping Sitewide on Every Order, Don't Miss Out!</p>
+    </div>
+  </div>
+
+  <main class="auth-page">
+    <a class="brand auth-brand" href="index.html">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#f6c400" /><path fill="#111" d="M6.5 28.5 14 15.2l4.1 6.4 4.4-9.6L33.5 28.5H6.5z" /></svg>
+      <span>FORME.</span>
+    </a>
+
+    <section class="auth-card" aria-labelledby="auth-title">
+      <div class="auth-tabs" role="tablist">
+        <button id="tab-in" type="button" role="tab" aria-selected="false" aria-controls="panel-in">Sign in</button>
+        <button class="is-active" id="tab-up" type="button" role="tab" aria-selected="true" aria-controls="panel-up">Sign up</button>
+      </div>
+
+      <form id="panel-in" data-mode="in" hidden>
+        <h1 id="auth-title">Welcome back</h1>
+        <p class="auth-lead">Sign in with the email you used to create your FORME account.</p>
+        <label>Email<input id="in-email" type="email" autocomplete="email" required placeholder="you@email.com" /></label>
+        <label>Password<input id="in-pass" type="password" autocomplete="current-password" required placeholder="Password" /></label>
+        <p class="auth-error" id="in-error" hidden></p>
+        <button class="auth-submit" type="submit">Sign in</button>
+      </form>
+
+      <form id="panel-up" data-mode="up">
+        <h1>Create account</h1>
+        <p class="auth-lead">New here? Sign up once. Your first name will show in the top bar.</p>
+        <div class="auth-row">
+          <label>First name<input id="up-first" type="text" autocomplete="given-name" required placeholder="First name" /></label>
+          <label>Last name<input id="up-last" type="text" autocomplete="family-name" required placeholder="Last name" /></label>
+        </div>
+        <label>Date of birth<input id="up-dob" type="date" autocomplete="bday" required /></label>
+        <label>Email<input id="up-email" type="email" autocomplete="email" required placeholder="you@email.com" /></label>
+        <label>Pincode<input id="up-pin" type="text" autocomplete="postal-code" required placeholder="6-digit pincode" inputmode="numeric" maxlength="6" /></label>
+        <label>Password<input id="up-pass" type="password" autocomplete="new-password" required placeholder="At least 6 characters" minlength="6" /></label>
+        <p class="auth-error" id="up-error" hidden></p>
+        <button class="auth-submit is-yellow" type="submit">Create account</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="account.js"></script>
+  <script src="auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FORME. — The Shirt Playbook</title>
+  <meta name="description" content="FORME menswear. Topwear, bottomwear, combos and winterwear." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500;1,700;1,800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="site-head">
+    <div class="topbar">
+      <div class="container">
+        <p>Free Shipping Sitewide on Every Order, Don't Miss Out!</p>
+        <div class="topbar-auth">
+          <a href="signin.html">Login</a>
+          <span aria-hidden="true">|</span>
+          <a href="signup.html">Signup</a>
+        </div>
+      </div>
+    </div>
+
+    <header class="header">
+      <div class="container header-bar">
+      <a class="brand" href="#top">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <circle cx="20" cy="20" r="20" fill="#f6c400" />
+          <path fill="#111" d="M6.5 28.5 14 15.2l4.1 6.4 4.4-9.6L33.5 28.5H6.5z" />
+        </svg>
+        <span>FORME.</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Primary">
+        <div class="drop">
+          <button type="button" aria-expanded="false">
+            Topwear
+            <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5" /></svg>
+          </button>
+          <div class="drop-menu mega">
+            <div class="menu-col">
+              <p>T-shirts</p>
+              <a href="plp.html?cat=combo-plain-tee">Plain T-shirts</a>
+              <a href="plp.html?cat=tee-printed">Printed T-shirts</a>
+              <a href="plp.html?cat=tee-active">Active T-Shirts</a>
+              <a href="plp.html?cat=tee-regular">Regular Fit T-shirts</a>
+              <a href="plp.html?cat=tee-oversize">Oversized T-shirts</a>
+              <a href="plp.html?cat=polos">Polo T-shirts</a>
+              <a href="plp.html?cat=tee-plus">Plus Size T-shirts</a>
+              <a href="plp.html?cat=fullsleeve">Full Sleeve T-shirts</a>
+              <a href="plp.html?cat=tee-all">View All</a>
+            </div>
+            <div class="menu-col">
+              <p>Shirts</p>
+              <a href="plp.html?cat=launch-regular">Plain Shirts</a>
+              <a href="plp.html?cat=combo-satin">Satin Shirt</a>
+              <a href="plp.html?cat=launch-flannel">Flannel Shirts</a>
+              <a href="plp.html?cat=launch-oxford">Oxford Shirts</a>
+              <a href="plp.html?cat=launch-corduroy">Corduroy Shirts</a>
+              <a href="plp.html?cat=linen">Linen Shirts</a>
+              <a href="plp.html?cat=shirts">View All</a>
+            </div>
+            <div class="menu-col">
+              <p>Polos</p>
+              <a href="plp.html?cat=polos">View All</a>
+            </div>
+            <div class="menu-col">
+              <p>Shop For Women</p>
+              <a href="plp.html?cat=women-top">Topwear</a>
+              <a href="plp.html?cat=women-bottom">Bottomwear</a>
+              <a href="plp.html?cat=women-all">View All</a>
+            </div>
+          </div>
+        </div>
+        <div class="drop">
+          <button type="button" aria-expanded="false">
+            Bottomwear
+            <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5" /></svg>
+          </button>
+          <div class="drop-menu plain">
+            <a href="plp.html?cat=trousers">Trousers</a>
+            <a href="plp.html?cat=pyjamas">Pyjamas</a>
+            <a href="plp.html?cat=airy">Airy Cotton Trousers</a>
+            <a href="plp.html?cat=korean">Korean Pants</a>
+            <a href="plp.html?cat=chinos">Chinos</a>
+            <a href="plp.html?cat=pinstripe">Pinstripe Trousers</a>
+            <a href="plp.html?cat=jeans">Jeans</a>
+            <a href="plp.html?cat=cargos">Cargo Pants</a>
+            <a href="plp.html?cat=boxers">Boxers</a>
+          </div>
+        </div>
+        <a href="combos.html">Combos</a>
+        <a href="plp.html?cat=arrivals">New Arrivals</a>
+        <a href="plp.html?cat=winter">Winterwear</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="search-btn" type="button" aria-label="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="M16 16.5 20 20.5" /></svg>
+        </button>
+        <a class="icon-btn wish-nav" href="wishlist.html" aria-label="Wishlist">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.2 4.8 13a4.2 4.2 0 0 1 6-6L12 8.2 13.2 7a4.2 4.2 0 0 1 6 6L12 20.2z"/></svg>
+          <span class="bag-badge" id="wish-count">0</span>
+        </a>
+        <button class="icon-btn bag-btn" id="bag-btn" type="button" aria-label="Bag">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 8.5h11l-.8 11h-9.4l-.8-11z" /><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5" /></svg>
+          <span class="bag-badge" id="bag-count">0</span>
+        </button>
+        <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      </div>
+      </div>
+    </header>
+
+    <form class="search-bar" id="search-bar" hidden>
+      <div class="container search-inner">
+        <label class="sr-only" for="search-input">Search products</label>
+        <input id="search-input" type="search" placeholder="Search shirts, jeans, polos" autocomplete="off" />
+        <button class="text-btn" id="search-close" type="button">Close</button>
+      </div>
+    </form>
+  </div>
+
+  <main id="top">
+    <section class="hero" aria-roledescription="carousel" aria-label="Campaigns">
+      <div class="hero-viewport">
+        <div class="hero-track" id="hero-track">
+          <article class="slide slide-banner">
+            <a href="plp.html?cat=arrivals">
+              <img src="image/site/hero-season.jpg" alt="Season of More. New arrivals." />
+            </a>
+          </article>
+          <article class="slide slide-banner">
+            <a href="plp.html">
+              <img src="image/site/hero-shirts.jpg" alt="Shirts." />
+            </a>
+          </article>
+          <article class="slide slide-banner">
+            <a href="plp.html?cat=winter">
+              <img src="image/site/hero-winter.jpg" alt="Winterwear." />
+            </a>
+          </article>
+          <article class="slide slide-banner">
+            <a href="#arrivals" data-filter="denim">
+              <img src="image/site/hero-trousers.jpg" alt="Trousers." />
+            </a>
+          </article>
+          <article class="slide slide-banner">
+            <a href="combos.html">
+              <img src="image/site/hero-combo.jpg" alt="Combos." />
+            </a>
+          </article>
+        </div>
+      </div>
+      <div class="hero-dots" role="tablist" aria-label="Choose campaign">
+        <button class="hero-dot is-active" type="button" aria-label="New arrivals"></button>
+        <button class="hero-dot" type="button" aria-label="Shirts"></button>
+        <button class="hero-dot" type="button" aria-label="Winterwear"></button>
+        <button class="hero-dot" type="button" aria-label="Trousers"></button>
+        <button class="hero-dot" type="button" aria-label="Combos"></button>
+      </div>
+    </section>
+
+    <section class="offers" id="combos">
+      <div class="container">
+      <img class="upi-banner-img" src="image/site/upi.jpg" alt="Get an extra ₹29 off on UPI and all prepaid orders" />
+
+      <header class="combos-head">
+        <h2>Combos</h2>
+        <p>30 Lakh+ times Bharat said “yes” to value.</p>
+      </header>
+
+      <div class="combo-wrap">
+        <div class="combo-row" id="combo-row">
+          <a class="combo-card" href="plp.html?cat=combo-loose-pj">
+            <div class="combo-photo">
+              <span class="byoc">#BYOC</span>
+              <img src="image/site/combo-pyjama.png" alt="Loose Fit Pyjama" />
+            </div>
+            <div class="combo-meta">
+              <div class="combo-title"><strong>Loose-Fit Pyjamas</strong><span>Pick any 2</span></div>
+              <div class="combo-price"><b>₹1599</b><s>₹1798</s><em>You save ₹199</em></div>
+            </div>
+          </a>
+          <a class="combo-card" href="plp.html?cat=combo-plain-shirts">
+            <div class="combo-photo">
+              <span class="byoc">#BYOC</span>
+              <img src="image/site/combo-plain-shirts.png" alt="Plain Shirts" />
+            </div>
+            <div class="combo-meta">
+              <div class="combo-title"><strong>Plain Shirts</strong><span>Pick any 3</span></div>
+              <div class="combo-price"><b>₹1998</b><s>₹2397</s><em>You save ₹399</em></div>
+            </div>
+          </a>
+          <a class="combo-card" href="plp.html?cat=combo-polo">
+            <div class="combo-photo">
+              <span class="byoc">#BYOC</span>
+              <img src="image/site/combo-polo.png" alt="Polo t-shirt" />
+            </div>
+            <div class="combo-meta">
+              <div class="combo-title"><strong>Polo T-shirts</strong><span>Pick any 3</span></div>
+              <div class="combo-price"><b>₹1499</b><s>₹1797</s><em>You save ₹298</em></div>
+            </div>
+          </a>
+          <a class="combo-card" href="plp.html?cat=combo-satin">
+            <div class="combo-photo">
+              <span class="byoc">#BYOC</span>
+              <img src="image/site/combo-satin.png" alt="Satin shirt" />
+            </div>
+            <div class="combo-meta">
+              <div class="combo-title"><strong>Double Cuff Satin Shirts</strong><span>Pick any 2</span></div>
+              <div class="combo-price"><b>₹1599</b><s>₹1798</s><em>You save ₹199</em></div>
+            </div>
+          </a>
+          <a class="combo-card" href="plp.html?cat=combo-regular-pj">
+            <div class="combo-photo">
+              <span class="byoc">#BYOC</span>
+              <img src="image/site/combo-regular-pj.png" alt="Regular PJs" />
+            </div>
+            <div class="combo-meta">
+              <div class="combo-title"><strong>Regular-Fit Pyjamas</strong><span>Pick any 2</span></div>
+              <div class="combo-price"><b>₹1599</b><s>₹1947</s><em>You save ₹348</em></div>
+            </div>
+          </a>
+          <a class="combo-card" href="plp.html?cat=combo-plain-tee">
+            <div class="combo-photo">
+              <span class="byoc">#BYOC</span>
+              <img src="image/site/combo-plain-tee.png" alt="Plain Tee Combo" />
+            </div>
+          </a>
+          <a class="combo-card" href="plp.html?cat=combo-melange">
+            <div class="combo-photo">
+              <img src="image/site/combo-melange.png" alt="Melange Polo" />
+            </div>
+          </a>
+          <a class="combo-card" href="plp.html?cat=combo-jacquard">
+            <div class="combo-photo">
+              <img src="image/site/combo-jacquard.png" alt="Jaquard T-shirt" />
+            </div>
+          </a>
+          <a class="combo-card" href="plp.html?cat=combo-jogger">
+            <div class="combo-photo">
+              <img src="image/site/combo-jogger.png" alt="Single Pocket Jogger" />
+            </div>
+          </a>
+        </div>
+        <button class="combo-next" id="combo-next" type="button" aria-label="Next combos">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" /></svg>
+        </button>
+      </div>
+      </div>
+    </section>
+
+    <section class="launch" id="new-launch">
+      <div class="container">
+      <header class="launch-head">
+        <h2>New launch</h2>
+        <p>Outfits for More Plans More Looks</p>
+      </header>
+      <div class="launch-wrap">
+        <div class="launch-row" id="launch-row">
+          <a class="launch-card" href="plp.html?cat=launch-corduroy">
+            <img src="image/site/launch-corduroy.jpg" alt="Corduroy" />
+            <div class="launch-copy">
+              <p>#SeasonOfMore</p>
+              <strong>Corduroy shirts</strong>
+              <span>For your outing plans</span>
+              <small>cotton shirts &amp; city-ready fits</small>
+              <em>Shop now</em>
+            </div>
+          </a>
+          <a class="launch-card" href="plp.html?cat=launch-striped">
+            <img src="image/site/launch-striped.jpg" alt="Striped" />
+            <div class="launch-copy">
+              <p>#SeasonOfMore</p>
+              <strong>Striped pants</strong>
+              <span>For your after-hours</span>
+              <small>city-soft bottoms that move</small>
+              <em>Shop now</em>
+            </div>
+          </a>
+          <a class="launch-card" href="plp.html?cat=launch-flannel">
+            <img src="image/site/launch-flannel.jpg" alt="Flannel" />
+            <div class="launch-copy">
+              <p>#SeasonOfMore</p>
+              <strong>Flannel shirts</strong>
+              <span>For your party plans</span>
+              <small>dark nights &amp; loud styling</small>
+              <em>Shop now</em>
+            </div>
+          </a>
+          <a class="launch-card" href="plp.html?cat=winter">
+            <img src="image/site/launch-winter.jpg" alt="Winter" />
+            <div class="launch-copy">
+              <p>#SeasonOfMore</p>
+              <strong>Winterwear</strong>
+              <span>For your winter getaways</span>
+              <small>easy wool-rich winterwear</small>
+              <em>Shop now</em>
+            </div>
+          </a>
+          <a class="launch-card" href="plp.html?cat=launch-cotton">
+            <img src="image/site/launch-cotton.jpg" alt="Cotton" />
+            <div class="launch-copy">
+              <p>#SeasonOfMore</p>
+              <strong>Cotton pants</strong>
+              <span>For your everyday plans</span>
+              <small>airy, easy, wrinkle-free</small>
+              <em>Shop now</em>
+            </div>
+          </a>
+          <a class="launch-card" href="plp.html?cat=launch-oxford">
+            <img src="image/site/launch-oxford.jpg" alt="Oxford" />
+            <div class="launch-copy">
+              <p>#SeasonOfMore</p>
+              <strong>Oxford shirts</strong>
+              <span>For your 9-to-5 looks</span>
+              <small>crisp, sharp, work-ready</small>
+              <em>Shop now</em>
+            </div>
+          </a>
+          <a class="launch-card" href="plp.html?cat=launch-regular">
+            <img src="image/site/launch-recycled.jpg" alt="Recycled" />
+            <div class="launch-copy">
+              <p>#SeasonOfMore</p>
+              <strong>Regular shirts</strong>
+              <span>For your weekend plans</span>
+              <small>easy cotton, all-day wear</small>
+              <em>Shop now</em>
+            </div>
+          </a>
+        </div>
+        <button class="launch-next" id="launch-next" type="button" aria-label="Next launches">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" /></svg>
+        </button>
+      </div>
+      </div>
+    </section>
+
+    <section class="winter" id="winter">
+      <div class="container">
+      <header class="winter-head">
+        <h2>Winter rollout</h2>
+        <p>Upto Snow Good...</p>
+      </header>
+      <a class="winter-banner" href="plp.html?cat=winter">
+        <img src="image/site/winter-banner.jpg" alt="Your layering season starts here." />
+      </a>
+      <img class="trust-img" src="image/site/trust.jpg" alt="COD available. 7 days return. 50 lakh plus happy customers." />
+      </div>
+    </section>
+
+    <section class="relaxed" id="relaxed">
+      <div class="container">
+        <header class="block-head">
+          <h2>Stay relaxed</h2>
+          <p>Falls Right. Feels Light. Never Clings.</p>
+        </header>
+        <div class="product-row">
+          <a class="product-card" href="pdp.html?id=black-relaxed-fit-pants" data-id="black-relaxed-fit-pants">
+            <span class="badge">New Arrival</span>
+            <img src="image/site/pant-black.jpg" alt="Black Airy Cotton Trousers" />
+            <strong>Black Airy Cotton Trousers</strong>
+            <span class="price"><b>₹998</b> <s>₹2999</s> <em>(67% OFF)</em></span>
+          </a>
+          <a class="product-card" href="pdp.html?id=white-relaxed-fit-pants" data-id="white-relaxed-fit-pants">
+            <img src="image/site/pant-white.jpg" alt="White Airy Cotton Trousers" />
+            <strong>White Airy Cotton Trousers</strong>
+            <span class="price"><b>₹998</b> <s>₹2999</s> <em>(67% OFF)</em></span>
+          </a>
+          <a class="product-card" href="pdp.html?id=mocha-brown-relaxed-fit-pants" data-id="mocha-brown-relaxed-fit-pants">
+            <img src="image/site/pant-mocha.jpg" alt="Mocha Brown Airy Cotton Trousers" />
+            <strong>Mocha Brown Airy Cotton Trousers</strong>
+            <span class="price"><b>₹998</b> <s>₹2999</s> <em>(67% OFF)</em></span>
+          </a>
+          <a class="product-card" href="pdp.html?id=sage-green-relaxed-fit-pants" data-id="sage-green-relaxed-fit-pants">
+            <span class="badge">New Arrival</span>
+            <img src="image/site/pant-sage.jpg" alt="Sage Green Airy Cotton Trousers" />
+            <strong>Sage Green Airy Cotton Trousers</strong>
+            <span class="price"><b>₹998</b> <s>₹2999</s> <em>(67% OFF)</em></span>
+          </a>
+          <a class="product-card" href="pdp.html?id=chocolate-brown-relaxed-fit-pants" data-id="chocolate-brown-relaxed-fit-pants">
+            <span class="badge">New Arrival</span>
+            <img src="image/site/pant-chocolate.jpg" alt="Chocolate Brown Airy Cotton Trousers" />
+            <strong>Chocolate Brown Airy Cotton Trousers</strong>
+            <span class="price"><b>₹998</b> <s>₹2999</s> <em>(67% OFF)</em></span>
+          </a>
+          <a class="product-card" href="pdp.html?id=slate-blue-relaxed-fit-pants" data-id="slate-blue-relaxed-fit-pants">
+            <span class="badge">New Arrival</span>
+            <img src="image/site/pant-slate.jpg" alt="Slate Blue Airy Cotton Trousers" />
+            <strong>Slate Blue Airy Cotton Trousers</strong>
+            <span class="price"><b>₹998</b> <s>₹2999</s> <em>(67% OFF)</em></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories" id="categories">
+      <div class="container">
+        <header class="categories-head">
+          <h2>Quick shop by <strong>Categories</strong></h2>
+          <p>Find your fit in seconds</p>
+        </header>
+        <div class="cat-wrap">
+          <div class="cat-row" id="cat-row">
+            <a class="cat-card" href="plp.html?cat=shirts">
+              <img src="image/site/cat-shirts.jpg" alt="Shirts" />
+            </a>
+            <a class="cat-card" href="plp.html?cat=trousers">
+              <img src="image/site/cat-trousers.jpg" alt="Trousers" />
+            </a>
+            <a class="cat-card" href="plp.html?cat=cargos">
+              <img src="image/site/cat-cargos.jpg" alt="Cargos" />
+            </a>
+            <a class="cat-card" href="plp.html?cat=polos">
+              <img src="image/site/cat-polos.jpg" alt="Polos" />
+            </a>
+            <a class="cat-card" href="plp.html?cat=winter">
+              <img src="image/site/cat-winter.jpg" alt="Winterwear" />
+            </a>
+            <a class="cat-card" href="plp.html?cat=jeans">
+              <img src="image/site/cat-jeans.jpg" alt="Jeans" />
+            </a>
+            <a class="cat-card" href="plp.html?cat=fullsleeve">
+              <img src="image/site/cat-fullsleeve.jpg" alt="Full sleeves" />
+            </a>
+            <a class="cat-card" href="plp.html?cat=pyjamas">
+              <img src="image/site/cat-pyjamas.jpg" alt="Pyjamas" />
+            </a>
+          </div>
+          <button class="cat-next" id="cat-next" type="button" aria-label="Next categories">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" /></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews" id="reviews">
+      <div class="container">
+        <header class="block-head">
+          <h2>FORME approved</h2>
+          <p>Real reviews from real people</p>
+        </header>
+        <div class="review-row">
+          <article class="review-card">
+            <img src="image/site/review-1.webp" alt="Buyer review" />
+          </article>
+          <article class="review-card">
+            <img src="image/site/review-2.webp" alt="Buyer review" />
+          </article>
+          <article class="review-card">
+            <img src="image/site/review-3.webp" alt="Buyer review" />
+          </article>
+          <article class="review-card">
+            <img src="image/site/review-4.webp" alt="Buyer review" />
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="stores" id="stores">
+      <div class="container">
+        <header class="block-head">
+          <h2>FORME stores</h2>
+        </header>
+        <div class="store-row">
+          <article class="store-card">
+            <img src="image/site/store-udaipur.jpg" alt="FORME store, Udaipur" />
+          </article>
+          <article class="store-card">
+            <img src="image/site/store-ahmedabad.jpg" alt="FORME store, Ahmedabad" />
+          </article>
+          <article class="store-card">
+            <img src="image/site/store-bhilwara.jpg" alt="FORME store, Bhilwara" />
+          </article>
+          <article class="store-card">
+            <img src="image/site/store-jaipur.jpg" alt="FORME store, Jaipur" />
+          </article>
+          <article class="store-card">
+            <img src="image/site/store-kota.jpg" alt="FORME store, Kota" />
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="featured">
+      <div class="container featured-bar">
+        <span>Featured</span>
+        <img src="image/site/press-disrupt.png" alt="BW Disrupt" />
+        <img src="image/site/press-startup.png" alt="Indian Startup Times" />
+        <img src="image/site/press-retailers.png" alt="Indian Retailer" />
+        <img src="image/site/press-toi.png" alt="The Times of India" />
+        <img src="image/site/press-fn.png" alt="Fashion Network" />
+        <img src="image/site/press-inc42.png" alt="Inc42" />
+        <img src="image/site/press-et.png" alt="The Economic Times" />
+      </div>
+    </div>
+
+    <section class="arrivals" id="arrivals">
+      <div class="container">
+        <header class="block-head">
+          <h2>New arrivals</h2>
+          <p>Get them before everyone else does</p>
+        </header>
+        <div class="arrival-filters" role="tablist" aria-label="Filter new arrivals">
+          <button class="pill is-active" type="button" data-arrival="all">View All</button>
+          <button class="pill" type="button" data-arrival="shirt">Shirts</button>
+          <button class="pill" type="button" data-arrival="trouser">Trousers</button>
+          <button class="pill" type="button" data-arrival="winter">Winterwear</button>
+          <button class="pill" type="button" data-arrival="polo">Polos</button>
+          <button class="pill" type="button" data-arrival="tee">T-shirts</button>
+        </div>
+        <div class="arrival-grid" id="arrival-grid">
+          <a class="arrival-card" href="pdp.html?id=olive-fleece" data-filter="outerwear" data-kind="winter">
+            <img src="image/site/arr-olive-fleece.jpg" alt="Olive Green Solid Fleece Jacket" />
+            <strong>Olive Green Solid Fleece Jacket</strong>
+            <small>Jacket</small>
+            <span class="price"><b>₹1299</b> <s>₹3999</s> <em>(68% OFF)</em></span>
+          </a>
+          <a class="arrival-card" href="pdp.html?id=grey-fleece" data-filter="outerwear" data-kind="winter">
+            <img src="image/site/arr-grey-fleece.jpg" alt="Grey Solid Fleece Jacket" />
+            <strong>Grey Solid Fleece Jacket</strong>
+            <small>Jacket</small>
+            <span class="price"><b>₹1299</b> <s>₹3999</s> <em>(68% OFF)</em></span>
+          </a>
+          <a class="arrival-card" href="pdp.html?id=grey-cord" data-filter="shirt" data-kind="shirt">
+            <span class="badge best">Bestseller</span>
+            <img src="image/site/arr-grey-cord.jpg" alt="Grey Textured Corduroy Shirt" />
+            <strong>Grey Textured Corduroy Shirt</strong>
+            <small>Corduroy Shirt</small>
+            <span class="price"><b>₹849</b> <s>₹2299</s> <em>(63% OFF)</em></span>
+          </a>
+          <a class="arrival-card" href="pdp.html?id=beige-cord" data-filter="shirt" data-kind="shirt">
+            <img src="image/site/arr-beige-cord.jpg" alt="Beige Textured Corduroy Shirt" />
+            <strong>Beige Textured Corduroy Shirt</strong>
+            <small>Corduroy Shirt</small>
+            <span class="price"><b>₹849</b> <s>₹2299</s> <em>(63% OFF)</em></span>
+          </a>
+          <a class="arrival-card" href="pdp.html?id=tan-jacket" data-filter="outerwear" data-kind="winter">
+            <img src="image/site/arr-tan-jacket.jpg" alt="Tan Brown Signature Suede Jacket" />
+            <strong>Tan Brown Signature Suede Jacket</strong>
+            <small>Jacket</small>
+            <span class="price"><b>₹1699</b> <s>₹4999</s> <em>(66% OFF)</em></span>
+          </a>
+          <a class="arrival-card" href="pdp.html?id=coffee-jacket" data-filter="outerwear" data-kind="winter">
+            <img src="image/site/arr-coffee-jacket.jpg" alt="Coffee Brown Signature Suede Jacket" />
+            <strong>Coffee Brown Signature Suede Jacket</strong>
+            <small>Jacket</small>
+            <span class="price"><b>₹1699</b> <s>₹4999</s> <em>(66% OFF)</em></span>
+          </a>
+          <a class="arrival-card" href="pdp.html?id=green-oxford" data-filter="shirt" data-kind="shirt">
+            <img src="image/site/arr-green-oxford.jpg" alt="Green Oxford Striped Shirt" />
+            <strong>Green Oxford Striped Shirt</strong>
+            <small>Oxford Shirt</small>
+            <span class="price"><b>₹799</b> <s>₹2299</s> <em>(65% OFF)</em></span>
+          </a>
+          <a class="arrival-card" href="pdp.html?id=pink-oxford" data-filter="shirt" data-kind="shirt">
+            <span class="badge best">Exclusive</span>
+            <img src="image/site/arr-pink-oxford.jpg" alt="Pink Oxford Striped Shirt" />
+            <strong>Pink Oxford Striped Shirt</strong>
+            <small>Oxford Shirt</small>
+            <span class="price"><b>₹799</b> <s>₹2299</s> <em>(65% OFF)</em></span>
+          </a>
+          <a class="arrival-card" href="pdp.html?id=ash-flannel" data-filter="shirt" data-kind="shirt">
+            <img src="image/site/arr-ash-flannel.jpg" alt="Ash Grey Recycled Solid Flannel Shirt" />
+            <strong>Ash Grey Recycled Solid Flannel Shirt</strong>
+            <small>Flannel Shirts</small>
+            <span class="price"><b>₹799</b> <s>₹2299</s> <em>(65% OFF)</em></span>
+          </a>
+          <a class="arrival-card" href="pdp.html?id=denim-flannel" data-filter="shirt" data-kind="shirt">
+            <span class="badge best">Selling Out Fast</span>
+            <img src="image/site/arr-denim-flannel.jpg" alt="Denim Blue Recycled Solid Flannel Shirt" />
+            <strong>Denim Blue Recycled Solid Flannel Shirt</strong>
+            <small>Flannel Shirts</small>
+            <span class="price"><b>₹799</b> <s>₹2299</s> <em>(65% OFF)</em></span>
+          </a>
+          <a class="arrival-card" href="pdp.html?id=beige-flannel" data-filter="shirt" data-kind="shirt">
+            <img src="image/site/arr-beige-flannel.jpg" alt="Beige Recycled Solid Flannel Shirt" />
+            <strong>Beige Recycled Solid Flannel Shirt</strong>
+            <small>Flannel Shirts</small>
+            <span class="price"><b>₹799</b> <s>₹2299</s> <em>(65% OFF)</em></span>
+          </a>
+          <a class="arrival-card" href="pdp.html?id=white-oxford" data-filter="shirt" data-kind="shirt">
+            <span class="badge best">Bestseller</span>
+            <img src="image/site/arr-white-oxford.jpg" alt="White Oxford Plain Shirt" />
+            <strong>White Oxford Plain Shirt</strong>
+            <small>Oxford Shirt</small>
+            <span class="price"><b>₹799</b> <s>₹2199</s> <em>(64% OFF)</em></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" id="footer">
+    <div class="container">
+    <div class="foot-news">
+      <p>Xclusive coupons, extra savings, and tons of EVERYDAY deals delivered straight to your Inbox.</p>
+      <form class="newsletter" id="newsletter">
+        <label class="sr-only" for="email">Email address</label>
+        <input id="email" type="email" placeholder="Enter your email address" required />
+        <button type="submit">Subscribe Now</button>
+        <p class="form-note" id="form-note" hidden>You're subscribed.</p>
+      </form>
+    </div>
+
+    <div class="foot-cols">
+      <div>
+        <p class="footer-label">Support</p>
+        <a href="#footer">Track Order</a>
+        <a href="#footer">Returns &amp; Exchange Policy</a>
+        <a href="#footer">FAQ's</a>
+        <a href="#footer">Terms &amp; Conditions</a>
+        <a href="#footer">Privacy Policy</a>
+        <a href="#footer">Shipping Policy</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+      <div>
+        <p class="footer-label">Company</p>
+        <a href="#footer">About Us</a>
+        <a href="#footer">Collaboration</a>
+        <a href="#footer">Career</a>
+        <a href="#footer">Media</a>
+        <a href="#footer">Stories</a>
+        <a href="#footer">FORME Blog</a>
+        <a href="#footer">Sitemap</a>
+      </div>
+      <div>
+        <p class="footer-label">Stores near me</p>
+        <a href="#footer">Udaipur</a>
+        <a href="#footer">Lucknow</a>
+        <a href="#footer">Ahmedabad</a>
+        <a href="#footer">Kota</a>
+        <a href="#footer">Mirzapur</a>
+        <a href="#footer">Bhilwara</a>
+        <a href="#footer">More Store Locations</a>
+      </div>
+      <div>
+        <p class="footer-label">Location</p>
+        <a href="mailto:support@forme.in">support@forme.in</a>
+        <p class="foot-address">FORME, Etlingpura Chouraha, Ahmedabad Main Road (NH 8- Near Mahadev Hotel) Udaipur, India- 313002</p>
+      </div>
+    </div>
+
+    <div class="foot-folds">
+      <details>
+        <summary>Why choose us</summary>
+        <p>Easy 7-day returns, secure prepaid checkout, and delivery across India.</p>
+      </details>
+      <details>
+        <summary>Popular categories</summary>
+        <p>
+          <a href="#arrivals" data-filter="shirt">T-shirts</a>
+          <a href="plp.html">Shirts</a>
+          <a href="#arrivals" data-filter="knit">Polos</a>
+          <a href="#arrivals" data-filter="denim">Jeans</a>
+          <a href="#combos">Pyjamas</a>
+        </p>
+      </details>
+    </div>
+
+    <div class="foot-base">
+      <div>
+        <p class="footer-label">100% Secure Payment</p>
+        <div class="pay-row" aria-label="Payment methods">
+          <span class="pay">RuPay</span>
+          <span class="pay">PhonePe</span>
+          <span class="pay">UPI</span>
+          <span class="pay">Paytm</span>
+          <span class="pay">COD</span>
+          <span class="pay">MobiKwik</span>
+          <span class="pay">Freecharge</span>
+        </div>
+      </div>
+      <div class="foot-social">
+        <p>Follow us to see our cooler side</p>
+        <div class="socials">
+          <a href="https://instagram.com" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="12" cy="12" r="3.5"/><circle cx="17.2" cy="6.8" r="0.8" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://linkedin.com" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 10.5V16M8 8h.01M12 16v-3.2a2 2 0 0 1 4 0V16"/></svg></a>
+          <a href="https://facebook.com" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h2V5h-2c-2.2 0-4 1.8-4 4v2H8v3h2v6h3v-6h2.2l.8-3H13V9c0-.6.4-1 1-1z"/></svg></a>
+          <a href="https://x.com" aria-label="X"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></a>
+          <a href="https://pinterest.com" aria-label="Pinterest"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M11 17.5c.4-1.4.7-2.3 1-3.2.2.4.8 1 1.6 1 2 0 3.4-1.8 3.4-4.2 0-2.2-1.6-3.6-3.8-3.6-2.6 0-4.2 1.8-4.2 4.1 0 1 .4 1.9 1.2 2.2.1 0 .2 0 .2-.1l.4-1.5c0-.1 0-.2-.1-.3-.2-.2-.3-.6-.3-1 0-1.3 1-2.5 2.6-2.5 1.4 0 2.2.9 2.2 2.1 0 1.6-.7 2.9-1.7 2.9-.6 0-.9-.5-.8-1l.3-1.2c.1-.4 0-.5-.2-.8-.2-.3-.5-.4-.8-.4-.7 0-1.3.7-1.3 1.7 0 .6.2 1 .2 1l-1 4.2"/></svg></a>
+          <a href="https://youtube.com" aria-label="YouTube"><svg viewBox="0 0 24 24"><rect x="3.5" y="6.5" width="17" height="11" rx="3"/><path d="M11 10.2v3.6l3.2-1.8z" fill="currentColor" stroke="none"/></svg></a>
+        </div>
+      </div>
+    </div>
+
+    <p class="copyright">Copyright © 2026 FORME. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="close" id="close-lightbox" type="button" aria-label="Close">&times;</button>
+    <img id="lightbox-img" alt="" />
+    <div class="lightbox-info">
+      <p class="eyebrow" id="lightbox-cat"></p>
+      <h3 id="lightbox-name"></h3>
+      <p id="lightbox-price"></p>
+      <button class="btn" id="add-bag" type="button">Add to bag</button>
+    </div>
+  </div>
+
+  <aside class="drawer" id="drawer" hidden aria-label="Shopping bag">
+    <div class="drawer-head">
+      <h3>Bag</h3>
+      <button class="text-btn" id="close-drawer" type="button">Close</button>
+    </div>
+    <ul id="bag-list"></ul>
+    <p class="drawer-total">Total <span id="bag-total">₹0</span></p>
+  </aside>
+  <div class="backdrop" id="backdrop" hidden></div>
+
+  <script src="catalog.js"></script>
+  <script src="catalog-more.js"></script>
+  <script src="catalog-launch.js"></script>
+  <script src="catalog-pages.js"></script>
+  <script src="catalog-menu.js"></script>
+  <script src="catalog-bottom.js"></script>
+  <script src="wishlist.js"></script>
+  <script src="search.js"></script>
+  <script src="script.js"></script>
+  <script src="account.js"></script>
+</body>
+</html>
