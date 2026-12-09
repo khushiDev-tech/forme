@@ -2355,6 +2355,21 @@ h2 { font-size: clamp(28px, 4vw, 44px); }
 
 .order-done h1 { margin: 0 0 8px; font-size: 26px; font-weight: 600; }
 .order-done p { color: #555; }
+.order-lines {
+  list-style: none;
+  margin: 18px 0 0;
+  padding: 0;
+  text-align: left;
+}
+.order-lines li {
+  display: grid;
+  gap: 2px;
+  padding: 12px 0;
+  border-top: 1px solid #eee;
+}
+.order-lines strong { font-weight: 600; }
+.order-lines span { color: #666; font-size: 13px; }
+.order-lines b { font-weight: 600; letter-spacing: 0.03em; }
 .order-done .auth-submit {
   display: inline-grid;
   place-items: center;

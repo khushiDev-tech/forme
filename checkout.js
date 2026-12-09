@@ -50,8 +50,19 @@ form.addEventListener("submit", (event) => {
     return;
   }
   note.hidden = true;
-  const order = "BY" + String(Math.floor(100000 + Math.random() * 900000));
+  const orders = bag.map((item, index) => ({
+    orderId: newOrderId(index),
+    name: item.name,
+    size: item.size || "",
+    qty: lineQty(item)
+  }));
   writeBag([]);
-  sessionStorage.setItem("beyoung-order", order);
+  sessionStorage.setItem("beyoung-order", JSON.stringify(orders));
   location.href = "thankyou.html";
 });
+
+function newOrderId(index) {
+  const stamp = Date.now().toString(36).toUpperCase();
+  const rand = Math.random().toString(36).slice(2, 6).toUpperCase();
+  return "BY" + stamp + rand + index.toString(36).toUpperCase();
+}
