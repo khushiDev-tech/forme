@@ -78,7 +78,7 @@ panelUp.addEventListener("submit", (event) => {
     showError("up-error", "This email is already registered. Sign in instead.");
     return;
   }
-  const user = { name: first + " " + last, first, last, dob, email, pincode, password };
+  const user = { id: newUserId(), name: first + " " + last, first, last, dob, email, pincode, password };
   users.push(user);
   saveUsers(users);
   setCurrentUser(user);

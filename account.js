@@ -21,8 +21,22 @@ function currentUser() {
   }
 }
 
+function newUserId() {
+  if (window.crypto && crypto.randomUUID) return crypto.randomUUID();
+  return "u-" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 10);
+}
+
 function setCurrentUser(user) {
-  localStorage.setItem(USER_KEY, JSON.stringify({ name: user.name, email: user.email }));
+  if (!user.id) {
+    const users = readUsers();
+    const found = users.find((item) => item.email === user.email);
+    user.id = newUserId();
+    if (found) {
+      found.id = user.id;
+      saveUsers(users);
+    }
+  }
+  localStorage.setItem(USER_KEY, JSON.stringify({ id: user.id, name: user.name, email: user.email }));
 }
 
 function paintAccount() {
