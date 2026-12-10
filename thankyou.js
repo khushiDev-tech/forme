@@ -8,24 +8,26 @@ function escapeHtml(value) {
   }[char]));
 }
 
-function readOrders() {
+function readCheckout() {
   const raw = sessionStorage.getItem("beyoung-order");
   if (!raw) return null;
   try {
     const parsed = JSON.parse(raw);
-    if (Array.isArray(parsed) && parsed.length) return parsed;
+    if (parsed && parsed.checkoutId && Array.isArray(parsed.items) && parsed.items.length) return parsed;
   } catch (error) {
-    return [{ orderId: raw, name: "Order", size: "", qty: 1 }];
+    return null;
   }
   return null;
 }
 
-const orders = readOrders();
+const checkout = readCheckout();
 const list = document.getElementById("order-lines");
-if (!orders || !list) {
+const checkoutId = document.getElementById("checkout-id");
+if (!checkout || !list || !checkoutId) {
   location.replace("cart.html");
 } else {
-  list.innerHTML = orders.map((item) => {
+  checkoutId.textContent = checkout.checkoutId;
+  list.innerHTML = checkout.items.map((item) => {
     const detail = [
       item.size ? "Size " + item.size : "",
       item.qty ? "Qty " + item.qty : ""
@@ -33,7 +35,6 @@ if (!orders || !list) {
     return `<li>
       <strong>${escapeHtml(item.name || "Product")}</strong>
       ${detail ? `<span>${escapeHtml(detail)}</span>` : ""}
-      <b>${escapeHtml(item.orderId)}</b>
     </li>`;
   }).join("");
 }

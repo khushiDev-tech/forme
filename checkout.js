@@ -58,19 +58,25 @@ form.addEventListener("submit", (event) => {
     return;
   }
   note.hidden = true;
-  const orders = bag.map((item, index) => ({
-    orderId: newOrderId(index),
-    name: item.name,
-    size: item.size || "",
-    qty: lineQty(item)
-  }));
+  const checkout = {
+    checkoutId: newCheckoutId(),
+    items: bag.map((item) => ({
+      name: item.name,
+      size: item.size || "",
+      qty: lineQty(item)
+    }))
+  };
   writeBag([]);
-  sessionStorage.setItem("beyoung-order", JSON.stringify(orders));
+  sessionStorage.setItem("beyoung-order", JSON.stringify(checkout));
   location.href = "thankyou.html";
 });
 
-function newOrderId(index) {
-  const stamp = Date.now().toString(36).toUpperCase();
-  const rand = Math.random().toString(36).slice(2, 6).toUpperCase();
-  return "BY" + stamp + rand + index.toString(36).toUpperCase();
+function newCheckoutId() {
+  const bytes = new Uint8Array(8);
+  if (window.crypto && crypto.getRandomValues) crypto.getRandomValues(bytes);
+  else {
+    for (let i = 0; i < bytes.length; i += 1) bytes[i] = Math.floor(Math.random() * 256);
+  }
+  const body = Array.from(bytes, (value) => value.toString(16).padStart(2, "0")).join("").toUpperCase();
+  return "CK" + body;
 }

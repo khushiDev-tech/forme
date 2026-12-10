@@ -2355,6 +2355,7 @@ h2 { font-size: clamp(28px, 4vw, 44px); }
 
 .order-done h1 { margin: 0 0 8px; font-size: 26px; font-weight: 600; }
 .order-done p { color: #555; }
+.order-done #checkout-id { color: #111; letter-spacing: 0.04em; }
 .order-lines {
   list-style: none;
   margin: 18px 0 0;
