@@ -3,8 +3,20 @@ const tabUp = document.getElementById("tab-up");
 const panelIn = document.getElementById("panel-in");
 const panelUp = document.getElementById("panel-up");
 
-function pageFor(mode) {
+function authFile(mode) {
   return mode === "up" ? "signup.html" : "signin.html";
+}
+
+function pageFor(mode) {
+  const file = authFile(mode);
+  const next = new URLSearchParams(location.search).get("next");
+  if (next !== "checkout.html") return file;
+  return file + "?next=checkout.html";
+}
+
+function goAfterAuth() {
+  const next = new URLSearchParams(location.search).get("next");
+  location.href = next === "checkout.html" ? "checkout.html" : "index.html";
 }
 
 function modeFromLocation() {
@@ -24,9 +36,8 @@ function showMode(mode, updateUrl) {
   tabIn.setAttribute("aria-selected", String(!signup));
   tabUp.setAttribute("aria-selected", String(signup));
   document.title = (signup ? "Sign up" : "Sign in") + " — FORME.";
-  const next = pageFor(mode);
-  if (updateUrl && !location.pathname.toLowerCase().endsWith(next)) {
-    history.pushState({ mode }, "", next);
+  if (updateUrl && !location.pathname.toLowerCase().endsWith(authFile(mode))) {
+    history.pushState({ mode }, "", pageFor(mode));
   }
 }
 
@@ -34,6 +45,12 @@ tabIn.addEventListener("click", () => showMode("in", true));
 tabUp.addEventListener("click", () => showMode("up", true));
 window.addEventListener("popstate", () => showMode(modeFromLocation(), false));
 showMode(modeFromLocation(), false);
+
+if (new URLSearchParams(location.search).get("next") === "checkout.html") {
+  document.querySelectorAll(".auth-lead").forEach((lead) => {
+    lead.textContent = "Sign in or sign up to place your order.";
+  });
+}
 
 function showError(id, message) {
   const note = document.getElementById(id);
@@ -51,7 +68,7 @@ panelIn.addEventListener("submit", (event) => {
     return;
   }
   setCurrentUser(user);
-  location.href = "index.html";
+  goAfterAuth();
 });
 
 panelUp.addEventListener("submit", (event) => {
@@ -82,5 +99,5 @@ panelUp.addEventListener("submit", (event) => {
   users.push(user);
   saveUsers(users);
   setCurrentUser(user);
-  location.href = "index.html";
+  goAfterAuth();
 });

@@ -56,4 +56,7 @@ document.getElementById("cart-lines").addEventListener("click", (event) => {
   paintCart();
 });
 
+const goCheckout = document.getElementById("go-checkout");
+if (goCheckout && !currentUser()) goCheckout.href = "signin.html?next=checkout.html";
+
 paintCart();

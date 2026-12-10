@@ -1,3 +1,7 @@
+if (!currentUser()) {
+  location.replace("signin.html?next=checkout.html");
+}
+
 function money(amount) {
   return "₹" + amount.toLocaleString("en-IN");
 }
@@ -47,6 +51,10 @@ form.addEventListener("submit", (event) => {
   if (!/^\d{6}$/.test(pin)) {
     note.hidden = false;
     note.textContent = "Enter a 6-digit pincode.";
+    return;
+  }
+  if (!currentUser()) {
+    location.href = "signin.html?next=checkout.html";
     return;
   }
   note.hidden = true;

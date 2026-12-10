@@ -113,7 +113,10 @@ function bagItem() {
 }
 
 document.getElementById("add-cart").addEventListener("click", () => addShopItem(bagItem(), "cart.html"));
-document.getElementById("buy-now").addEventListener("click", () => addShopItem(bagItem(), "checkout.html"));
+document.getElementById("buy-now").addEventListener("click", () => {
+  const next = currentUser() ? "checkout.html" : "signin.html?next=checkout.html";
+  addShopItem(bagItem(), next);
+});
 
 document.getElementById("pin-check").addEventListener("click", () => {
   const pin = document.getElementById("pin").value.trim();
